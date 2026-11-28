@@ -1,280 +1,219 @@
 <!doctype html>
-<html lang="it"><head>
+<html lang="it">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy e cookie · Selecta</title>
-<meta name="description" content="Quali dati tratta selectaofferte.it, perché, dove e per quanto tempo: niente cookie, statistiche senza indirizzi IP, i tuoi diritti.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Selecta Offerte">
-<meta property="og:locale" content="it_IT">
-<meta property="og:url" content="https://selectaofferte.it/privacy/">
-<meta property="og:title" content="Privacy e cookie · Selecta">
-<meta property="og:description" content="Quali dati tratta selectaofferte.it, perché, dove e per quanto tempo.">
-<meta property="og:image" content="https://selectaofferte.it/anteprima.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Selecta Offerte: Privacy e cookie">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy e cookie · Selecta Offerte</title>
+<meta name="description" content="Quali dati tratta Selecta Offerte, perché, dove e per quanto tempo, e quali sono i tuoi diritti.">
 <link rel="canonical" href="https://selectaofferte.it/privacy/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#14233B">
+<link rel="preload" href="/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{--ink:#14233B;--ivory:#F4EEE2;--paper:#FBF8F2;--gold:#D4AF6A;--gold2:#B8924A;--muted:#6B7385;--line:rgba(20,35,59,.10)}
-*{box-sizing:border-box}[hidden]{display:none!important}
-body{margin:0;background:var(--ivory);color:var(--ink);font:400 16px/1.45 Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.hero{background:var(--bg,var(--ink));color:var(--ivory);text-align:center;padding:44px 20px 40px;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;left:50%;top:50%;width:900px;height:900px;transform:translate(-50%,-50%);border-radius:50%;
-background:radial-gradient(circle,rgba(212,175,106,.18),rgba(212,175,106,.04) 40%,transparent 68%)}
-.hero>*{position:relative}.logo{font:400 30px/1 "Instrument Serif",serif;opacity:.9}.logo i{color:var(--gold);font-style:normal}
-h1{font:400 50px/1.02 "Instrument Serif",serif;margin:16px 0 0}h1 i{color:var(--gold)}
-.sub{margin:14px auto 0;max-width:520px;color:rgba(244,238,226,.82);font-size:15px;text-wrap:balance}
-main{max-width:1000px;margin:0 auto;padding:26px 16px 40px}
-footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 20px 40px;border-top:1px solid var(--line);margin-top:40px}
-footer p{max-width:620px;margin:6px auto}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media(min-width:720px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
-.card{background:var(--paper);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
-.ph{position:relative;background:#fff;aspect-ratio:1/1;overflow:hidden}
-.ph img{position:absolute;left:12%;top:12%;width:76%;height:76%;object-fit:contain}
-.noimg:after{content:"Selecta.";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 30px "Instrument Serif",serif;color:rgba(20,35,59,.18)}
-.pct{position:absolute;top:10px;left:10px;background:var(--gold);color:var(--ink);font-weight:600;font-size:13px;padding:4px 9px;border-radius:20px}
-.tx{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
-.nm{font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:4.05em}
-.pr b{font:400 26px/1 "Instrument Serif",serif;margin-right:6px}.pr s{color:var(--muted);font-size:13px}.pr span{display:block;font-size:11px;color:var(--muted);margin-top:3px}
-.btn{display:block;text-align:center;border-radius:30px;padding:10px 4px;font-weight:500;font-size:13px;white-space:nowrap;background:var(--ink);color:var(--ivory);margin-top:auto}
-.cta{display:block;margin:40px auto 0;max-width:620px;text-align:center;background:var(--ink);color:var(--ivory);border-radius:22px;padding:24px}
-.cta span{display:block;font:italic 400 28px/1.2 "Instrument Serif",serif;color:var(--gold);margin-bottom:6px}
-.cta a{display:inline-block;margin:12px 6px 0;padding:10px 18px;border-radius:30px;background:var(--gold);color:var(--ink);font-weight:500;font-size:14px}
-
-.box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px 18px;max-width:640px;margin:0 auto 18px}
-.box h2{font:400 32px/1.1 "Instrument Serif",serif;margin:0 0 8px}.box h2 i{color:var(--gold2)}
-.fld{display:flex;gap:8px}.fld input{flex:1;min-width:0;border:1px solid rgba(20,35,59,.18);border-radius:30px;padding:12px 16px;font:inherit;font-size:16px;background:var(--paper);outline:0}
-.fld button{border:0;border-radius:30px;background:var(--ink);color:var(--ivory);font:500 15px Outfit,sans-serif;padding:0 18px;cursor:pointer}
-.mine{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.mine span{background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:7px 8px 7px 13px;font-size:14px;display:inline-flex;align-items:center;gap:6px}
-.mine button{border:0;background:none;color:var(--muted);cursor:pointer;font-size:15px}
-.hint{font-size:12.5px;color:var(--muted);margin:10px 2px 0}.tg{display:inline-block;margin-top:12px;background:#2AABEE;color:#fff;border-radius:30px;padding:9px 15px;font-size:14px;font-weight:500}
-.sec{font:italic 400 28px/1.1 "Instrument Serif",serif;margin:28px 4px 12px}.new{position:absolute;top:10px;right:10px;background:#2E7D4F;color:#fff;font-size:11px;font-weight:600;padding:4px 8px;border-radius:20px}
-.empty{color:var(--muted);font-size:14px;margin:6px 4px 0}
-</style><style id="sx-skin">
-/* ===== Selecta: stessa grafica della home selectaofferte.it =====
-   Blocco aggiunto: barra in alto, titolo, schede, riquadri, «Segui Selecta».
-   Il resto della pagina (id, classi dello script, JavaScript) non è cambiato. */
-.sx-bar{position:sticky;top:0;z-index:15;background:var(--sx-bar,#101D31);border-bottom:1px solid rgba(244,238,226,.14);
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.sx-bar__in{max-width:1180px;margin:0 auto;height:60px;display:flex;align-items:center;gap:20px}
-.sx-logo{display:block;line-height:0;margin-left:-6px;text-decoration:none}
-.sx-logo svg{height:44px;width:auto;display:block}
-.sx-bar nav{margin-left:auto}
-.sx-nav{display:flex;gap:4px;list-style:none;margin:0;padding:0}
-.sx-nav a{display:block;padding:7px 12px;border-radius:999px;font-size:15px;color:rgba(244,238,226,.72);text-decoration:none;transition:color .16s,background-color .16s}
-.sx-nav a:hover{color:#F4EEE2;background:rgba(244,238,226,.08)}
-.sx-nav a[aria-current]{color:#F4EEE2}
-.sx-pill{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 16px;border-radius:999px;border:1px solid rgba(212,175,106,.6);
-  background:rgba(212,175,106,.1);color:#F4EEE2;font-size:15px;text-decoration:none;white-space:nowrap;transition:background-color .16s}
-.sx-pill:hover{background:rgba(212,175,106,.2)}
-.sx-bar a:focus-visible,.sx-follow a:focus-visible{outline:2px solid #D4AF6A;outline-offset:3px}
-@media(max-width:860px){.sx-bar nav{display:none}.sx-pill{margin-left:auto}.sx-logo svg{height:40px}}
-
-/* titolo: la scritta piccola passa nella barra, al suo posto il grande «Selecta.» in filigrana */
-.hero .logo{display:none}
-.hero{padding-top:52px;padding-bottom:54px}
-.hero>.sx-wm{position:absolute;left:50%;bottom:-.25em;transform:translateX(-50%);font:400 clamp(170px,34vw,520px)/1 "Instrument Serif",Georgia,serif;
-  letter-spacing:-.02em;white-space:nowrap;color:rgba(244,238,226,.05);pointer-events:none;-webkit-user-select:none;user-select:none}
-.hero>.sx-wm i{font-style:normal;color:rgba(212,175,106,.22)}
-.hero h1{font-size:clamp(46px,6.4vw,82px);line-height:.98;letter-spacing:-.01em;text-wrap:balance}
-.hero .em{margin-top:0}
-
-/* riquadri come i biglietti della home */
-.box{background:#FBF8F2;border:0;border-radius:20px;
-  box-shadow:0 1px 2px rgba(20,35,59,.06),0 14px 34px -20px rgba(20,35,59,.38)}
-.rh h2,.day h2,.sep{text-wrap:balance}
-main input:not([type=checkbox]):not([type=radio]):not([type=date]),main select,main textarea{background:#fff}
-
-/* schede delle offerte come in vetrina: foto su bianco, sconto blu, prezzo in evidenza */
-.card{border:0;border-radius:16px;box-shadow:0 1px 2px rgba(20,35,59,.08),0 10px 22px -12px rgba(20,35,59,.32)}
-.pct{background:#14233B;color:#F4EEE2;border-radius:999px;font-weight:600}
-.pr b{font:600 23px/1 Outfit,system-ui,sans-serif;letter-spacing:-.02em;color:#14233B}
-.btn{transition:transform .12s,background-color .16s}
-.btn:active,.go:active{transform:scale(.98)}
-@media(hover:hover) and (pointer:fine){.card{transition:transform .2s cubic-bezier(.23,1,.32,1)}.card:hover{transform:translateY(-3px)}}
-
-/* «Segui Selecta» in fondo, come nella home */
-.sx-follow{max-width:680px;margin:44px auto 0;padding:0 16px;text-align:center}
-.sx-follow p{margin:0 0 14px;font:400 32px/1.05 "Instrument Serif",Georgia,serif;color:#14233B}
-.sx-follow p i{color:#9A7536}
-.sx-follow p span{display:block;margin-top:6px;font:400 14px/1.4 Outfit,system-ui,sans-serif;color:#565E70}
-.sx-follow__links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
-.sx-ico{width:17px;height:17px;flex:0 0 auto}
-.sx-follow__links a{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:999px;background:var(--sx-follow,#14233B);color:#F4EEE2;
-  font:500 15px Outfit,system-ui,sans-serif;text-decoration:none;transition:background-color .16s}
-.sx-follow__links a:first-child{background:#D4AF6A;color:#14233B}
-footer .sx-flogo{display:block;margin:0 auto 10px;width:max-content;line-height:0}
-footer .sx-flogo svg{height:38px;width:auto}
-
-.mine span{background:#fff}
+@font-face{font-family:"Instrument Serif";src:url(/fonts/iserif.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(/fonts/iserif-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Outfit";src:url(/fonts/outfit.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{--blu:#14233B;--avorio:#F4EEE2;--carta:#FBF8F2;--oro:#D4AF6A;--oro-testo:#8A6A2E;--grigio:#565E70;--linea:rgba(20,35,59,.14)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--carta);color:var(--blu);font:400 16.5px/1.65 Outfit,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--blu);text-underline-offset:.18em;overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+.bar{background:var(--blu);color:var(--avorio)}
+.bar__in{max-width:46rem;margin:0 auto;padding:.9rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{font-family:"Instrument Serif",Georgia,serif;font-size:1.7rem;line-height:1;color:var(--avorio);text-decoration:none}
+.logo i{color:var(--oro);font-style:normal}
+.home{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.1rem;border-radius:999px;background:var(--oro);color:var(--blu);font-weight:600;text-decoration:none}
+main{max-width:46rem;margin:0 auto;padding:2.2rem 1.25rem 4rem}
+h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(2.6rem,1.8rem + 3vw,3.6rem);line-height:1;margin:0 0 .6rem}
+h1 i{color:var(--oro-testo)}
+h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:1.75rem;line-height:1.1;margin:2.4rem 0 .6rem;scroll-margin-top:1rem}
+p,ul{margin:.6rem 0}
+ul{padding-left:1.2rem}
+li{margin:.3rem 0}
+code{font-size:.88em;background:rgba(20,35,59,.06);border-radius:5px;padding:.05em .3em;word-break:break-word}
+.tw{overflow-x:auto;margin:.9rem 0;border:1px solid var(--linea);border-radius:14px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--linea)}
+tr:last-child td{border-bottom:0}
+th{background:rgba(212,175,106,.18);font-weight:600}
+#avvisi-email{padding-top:.2rem}
+footer{border-top:1px solid var(--linea);max-width:46rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;font-size:.9rem;color:var(--grigio)}
 </style>
-<style id="sx-fonts">@font-face{font-family:"Instrument Serif";src:url('/fonts/iserif.woff2') format("woff2");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Instrument Serif";src:url('/fonts/iserif-italic.woff2') format("woff2");font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:"Outfit";src:url('/fonts/outfit.woff2') format("woff2");font-weight:100 900;font-style:normal;font-display:swap}</style>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<style id="sx-extra">
-/* Ritocchi: tasto Home, informativa, contrasti (testo piccolo almeno 4,5:1) */
-:root{--muted:#565E70;--gold2:#866830}
-.sx-home{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 16px 0 12px;border-radius:999px;margin-left:auto;
-  background:#D4AF6A;color:#14233B;font:600 15px/1 Outfit,system-ui,sans-serif;text-decoration:none;white-space:nowrap;
-  transition:background-color .16s}
-@media (min-width:861px){.sx-bar nav + .sx-home{margin-left:0}}
-.sx-home:hover{background:#E8CD95}
-.sx-home svg{width:16px;height:16px}
-.sx-home:focus-visible{outline:2px solid #F4EEE2;outline-offset:3px}
-.sx-info{margin:6px 0 0;font-size:12.5px;line-height:1.45;color:#565E70}
-.sx-info a{color:inherit;text-decoration:underline;text-underline-offset:2px}
-form[hidden] + .sx-info,[hidden] > .sx-info{display:none}
-.sx-vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
-@media (max-width:420px){.sx-home{height:38px;padding:0 14px 0 10px;font-size:14px}}
-</style>
-<style id="sx-privacy">
-.pv{max-width:760px}.pv .box{margin-bottom:16px}.pv h2{margin-bottom:10px}
-.pv p,.pv li{font-size:16px;line-height:1.6}.pv ul{padding-left:20px;margin:8px 0}.pv li{margin:6px 0}
-.pv a{text-decoration:underline;text-underline-offset:2px}.pv code{font-size:.88em;background:rgba(20,35,59,.06);padding:1px 5px;border-radius:5px;word-break:break-word}
-.pv-t{overflow-x:auto;margin:10px 0}.pv table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.45}
-.pv th,.pv td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid rgba(20,35,59,.12)}
-.pv th{font-weight:600;background:rgba(20,35,59,.04)}
-@media(max-width:560px){.pv table{font-size:13.5px}.pv th,.pv td{padding:8px 6px}}
-</style>
-</head><body>
-<div class="sx-bar" role="navigation" aria-label="Menu di Selecta"><div class="sx-bar__in"><a class="sx-logo" href="/" aria-label="Selecta, vai alla pagina principale"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2667 1420" aria-hidden="true" focusable="false"><g transform="translate(60,60)"><path d="M184.0 999Q164.0 999 139.5 995.0Q115.0 991 93.5 985.0Q72.0 979 60.0 972Q53.0 968 49.5 963.5Q46.0 959 46.0 948L41.0 791Q41.0 771 54.0 771Q65.0 771 69.0 789L78.0 827Q112.0 970 205.0 970Q255.0 970 284.5 936.5Q314.0 903 314.0 842Q314.0 783 283.5 732.0Q253.0 681 186.0 631Q112.0 578 78.0 528.5Q44.0 479 44.0 423Q44.0 349 95.5 304.5Q147.0 260 227.0 260Q257.0 260 285.0 267.0Q313.0 274 331.0 287Q337.0 291 340.5 296.0Q344.0 301 344.0 309L347.0 460Q347.0 477 334.0 477Q325.0 477 321.0 463L314.0 438Q292.0 361 268.5 325.5Q245.0 290 201.0 290Q158.0 290 132.5 318.0Q107.0 346 107.0 397Q107.0 440 135.0 479.0Q163.0 518 233.0 574Q308.0 635 342.5 691.5Q377.0 748 377.0 812Q377.0 868 352.0 910.0Q327.0 952 283.5 975.5Q240.0 999 184.0 999Z" fill="#F4EEE2"/><path d="M599.0 999Q551.0 999 513.0 967.0Q475.0 935 452.5 876.5Q430.0 818 430.0 741Q430.0 662 453.0 602.0Q476.0 542 516.0 508.0Q556.0 474 605.0 474Q664.0 474 700.5 522.5Q737.0 571 737.0 680Q737.0 713 712.0 713H522.0Q502.0 713 502.0 736Q502.0 842 533.0 895.0Q564.0 948 612.0 948Q650.0 948 674.0 921.0Q698.0 894 713.0 830Q716.0 819 726.0 819Q738.0 819 735.0 839Q719.0 928 684.0 963.5Q649.0 999 599.0 999ZM519.0 688H620.0Q668.0 688 668.0 638Q668.0 573 652.0 536.0Q636.0 499 604.0 499Q565.0 499 538.5 544.0Q512.0 589 504.0 672Q502.0 688 519.0 688Z" fill="#F4EEE2"/><path d="M782.0 990Q770.0 990 770.0 979Q770.0 969 781.0 967L795.0 965Q816.0 962 826.0 953.0Q836.0 944 836.0 923V350Q836.0 332 830.5 325.0Q825.0 318 811.0 317L788.0 314Q777.0 312 777.0 302Q777.0 292 788.0 290Q816.0 284 836.0 276.0Q856.0 268 869.0 260Q885.0 250 893.0 250Q904.0 250 904.0 266V923Q904.0 944 910.5 952.5Q917.0 961 938.0 964L961.0 967Q972.0 969 972.0 979Q972.0 990 960.0 990Z" fill="#F4EEE2"/><path d="M1174.0 999Q1126.0 999 1088.0 967.0Q1050.0 935 1027.5 876.5Q1005.0 818 1005.0 741Q1005.0 662 1028.0 602.0Q1051.0 542 1091.0 508.0Q1131.0 474 1180.0 474Q1239.0 474 1275.5 522.5Q1312.0 571 1312.0 680Q1312.0 713 1287.0 713H1097.0Q1077.0 713 1077.0 736Q1077.0 842 1108.0 895.0Q1139.0 948 1187.0 948Q1225.0 948 1249.0 921.0Q1273.0 894 1288.0 830Q1291.0 819 1301.0 819Q1313.0 819 1310.0 839Q1294.0 928 1259.0 963.5Q1224.0 999 1174.0 999ZM1094.0 688H1195.0Q1243.0 688 1243.0 638Q1243.0 573 1227.0 536.0Q1211.0 499 1179.0 499Q1140.0 499 1113.5 544.0Q1087.0 589 1079.0 672Q1077.0 688 1094.0 688Z" fill="#F4EEE2"/><path d="M1517.0 999Q1473.0 999 1437.5 969.5Q1402.0 940 1381.0 885.0Q1360.0 830 1360.0 754Q1360.0 669 1385.5 606.0Q1411.0 543 1455.0 508.5Q1499.0 474 1553.0 474Q1599.0 474 1625.0 492Q1635.0 499 1635.0 514L1637.0 636Q1637.0 651 1625.0 651Q1614.0 651 1611.0 638Q1597.0 583 1584.0 553.0Q1571.0 523 1557.0 511.5Q1543.0 500 1526.0 500Q1506.0 500 1484.5 523.0Q1463.0 546 1448.5 597.5Q1434.0 649 1434.0 733Q1434.0 840 1461.5 894.0Q1489.0 948 1533.0 948Q1568.0 948 1591.5 919.0Q1615.0 890 1632.0 814Q1635.0 803 1644.0 803Q1656.0 803 1653.0 823Q1642.0 893 1622.5 931.5Q1603.0 970 1576.5 984.5Q1550.0 999 1517.0 999Z" fill="#F4EEE2"/><path d="M1823.0 999Q1788.0 999 1765.5 974.5Q1743.0 950 1743.0 894V520Q1743.0 508 1731.0 508H1702.0Q1686.0 508 1686.0 496Q1686.0 488 1695.0 482Q1728.0 459 1748.0 432.5Q1768.0 406 1783.0 360Q1790.0 339 1800.0 339Q1811.0 339 1811.0 355V466Q1811.0 480 1825.0 480H1890.0Q1906.0 480 1906.0 494Q1906.0 508 1890.0 508H1825.0Q1811.0 508 1811.0 522V895Q1811.0 917 1818.0 929.5Q1825.0 942 1844.0 942Q1865.0 942 1878.5 921.0Q1892.0 900 1896.0 853Q1898.0 839 1909.0 839Q1921.0 839 1921.0 854Q1918.0 931 1889.5 965.0Q1861.0 999 1823.0 999Z" fill="#F4EEE2"/><path d="M2055.0 999Q2013.0 999 1986.0 972.5Q1959.0 946 1959.0 902Q1959.0 859 1986.0 820.5Q2013.0 782 2060.0 751.0Q2107.0 720 2167.0 701Q2180.0 697 2180.0 684V593Q2180.0 545 2165.0 524.5Q2150.0 504 2124.0 504Q2099.0 504 2078.5 526.5Q2058.0 549 2049.0 602Q2044.0 634 2027.5 648.5Q2011.0 663 1994.0 663Q1966.0 663 1966.0 635Q1966.0 606 1982.5 577.5Q1999.0 549 2026.0 525.5Q2053.0 502 2085.0 488.0Q2117.0 474 2149.0 474Q2248.0 474 2248.0 589V895Q2248.0 937 2269.0 937Q2282.0 937 2293.0 919.5Q2304.0 902 2304.0 860Q2304.0 844 2317.0 844Q2329.0 844 2329.0 861Q2329.0 934 2303.5 966.5Q2278.0 999 2246.0 999Q2222.0 999 2208.0 979.5Q2194.0 960 2189.0 933Q2188.0 923 2180.5 922.5Q2173.0 922 2166.0 932Q2142.0 965 2117.0 982.0Q2092.0 999 2055.0 999ZM2082.0 953Q2108.0 953 2130.0 934.5Q2152.0 916 2166.0 885.0Q2180.0 854 2180.0 815V742Q2180.0 723 2159.0 731Q2098.0 753 2064.5 791.5Q2031.0 830 2031.0 884Q2031.0 953 2082.0 953Z" fill="#F4EEE2"/><path d="M2441.0 999Q2419.0 999 2403.5 984.5Q2388.0 970 2388.0 946Q2388.0 923 2403.5 908.5Q2419.0 894 2441.0 894Q2461.0 894 2477.0 908.5Q2493.0 923 2493.0 946Q2493.0 970 2477.0 984.5Q2461.0 999 2441.0 999Z" fill="#D4AF6A"/></g></svg></a><nav aria-label="Selecta"><ul class="sx-nav"><li><a href="/tech/">Tech</a></li><li><a href="/casa/">Casa</a></li><li><a href="/bimbi/">Bimbi</a></li><li><a href="/#regali">Regali</a></li><li><a href="/#seguici">Seguici</a></li></ul></nav><a class="sx-home" href="/" data-sx-home><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M9.5 3.5L5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Home</a></div></div>
-
-<header class="hero"><span class="sx-wm" aria-hidden="true">Selecta<i>.</i></span><div class="logo">Selecta<i>.</i></div><h1>Privacy e <i>cookie</i></h1>
-<p class="sub">Ultimo aggiornamento: 2 novembre 2026</p></header>
-<main class="pv">
-<section class="box"><p>Questa pagina spiega quali dati tratta selectaofferte.it («Selecta Offerte», «Selecta»), perché, dove e per quanto tempo, e quali sono i tuoi diritti.</p></section>
-
-<section class="box"><h2>1. Chi è il <i>titolare</i></h2>
-<p>Titolare del trattamento: <b>Selecta Offerte</b>.<br>Per qualsiasi richiesta sulla privacy: <a href="mailto:selectaofferte@gmail.com"><b>selectaofferte@gmail.com</b></a></p></section>
-
-<section class="box"><h2>2. Navigare sul <i>sito</i></h2>
+</head>
+<body>
+<header class="bar"><div class="bar__in"><a class="logo" href="/" aria-label="Selecta, vai alla pagina principale">Selecta<i>.</i></a><a class="home" href="/">Home</a></div></header>
+<main>
+<h1>Privacy e <i>cookie</i></h1>
+<p>Ultimo aggiornamento: 28 novembre 2026</p>
+<p>Questa pagina spiega quali dati tratta selectaofferte.it («Selecta Offerte», «Selecta»), perché, dove e per quanto tempo, e quali sono i tuoi diritti.</p>
+<h2 id="titolare">1. Chi è il titolare</h2>
+<p>Titolare del trattamento: <strong>Giuseppe Tarantino</strong>
+Per qualsiasi richiesta sulla privacy: <strong>selectaofferte@gmail.com</strong></p>
+<h2 id="navigare">2. Navigare sul sito</h2>
 <ul>
-<li><b>Niente cookie.</b> Il sito non usa cookie, né nostri né di altri.</li>
-<li><b>Statistiche:</b> contiamo le visite con <b>GoatCounter</b>, installato sul nostro server in Germania (<code>stats.selectaofferte.it</code>), senza servizi di terzi. Non usa cookie né la memoria del browser. Registra solo dati in forma aggregata: pagina visitata, sito di provenienza, browser e sistema operativo, larghezza dello schermo, lingua e paese. Conta anche, in forma aggregata, i clic verso Amazon (quale prodotto, non chi ha cliccato). <b>Non salviamo il tuo indirizzo IP:</b> per riconoscere le visite ripetute resta solo in memoria, al massimo 8 ore. I dati aggregati restano al massimo 400 giorni. Il contatore non c'è nelle pagine delle liste regali e del Babbo Natale segreto.</li>
-<li><b>Dove sta il sito.</b> Le pagine sono ospitate su GitHub Pages (GitHub, Inc., Stati Uniti). Come ogni server, quando apri una pagina GitHub riceve dati tecnici come l'indirizzo IP e il tipo di browser, e li usa anche per la sicurezza, come spiega la sua informativa.</li>
-<li><b>Le foto dei prodotti</b> si caricano dai server di Amazon (<code>ws-eu.amazon-adsystem.com</code>, <code>m.media-amazon.com</code>, <code>images-eu.ssl-images-amazon.com</code>): quando la pagina le mostra, Amazon riceve il tuo indirizzo IP. Alcune foto sono salvate sul nostro sito (<code>/vetrina/img/</code>).</li>
-<li><b>I font</b> (i caratteri) sono dentro le pagine: non vengono scaricati da Google o da altri.</li>
-</ul></section>
-
-<section class="box"><h2>3. Cosa resta sul tuo <i>telefono</i> o computer</h2>
-<p>Alcune funzioni che usi tu salvano piccoli dati <b>solo nel tuo browser</b> (localStorage). Non arrivano a noi, non servono a riconoscerti e puoi cancellarli quando vuoi dalle impostazioni del browser. Sono strumenti tecnici, che servono a darti la funzione che hai chiesto: per questo non serve il consenso né un banner.</p>
-<div class="pv-t"><table>
-<thead><tr><th>Nome</th><th>A cosa serve</th><th>Pagina</th></tr></thead>
+<li><strong>Niente cookie.</strong> Il sito non usa cookie, né nostri né di altri.</li>
+<li><strong>Statistiche:</strong> contiamo le visite con <strong>GoatCounter</strong>, installato sul nostro server in Germania (<code>stats.selectaofferte.it</code>), senza servizi di terzi. Non usa cookie né la memoria del browser. Registra solo dati in forma aggregata: pagina visitata, sito di provenienza, browser e sistema operativo, larghezza dello schermo, lingua e paese. Conta anche, in forma aggregata, i clic verso Amazon (quale prodotto, non chi ha cliccato). <strong>Non salviamo il tuo indirizzo IP:</strong> per riconoscere le visite ripetute resta solo in memoria, al massimo 8 ore. I dati aggregati restano al massimo 400 giorni. Il contatore non c'è nelle pagine delle liste regali e del Babbo Natale segreto.</li>
+<li><strong>Dove sta il sito.</strong> Le pagine sono ospitate su GitHub Pages (GitHub, Inc., Stati Uniti). Come ogni server, quando apri una pagina GitHub riceve dati tecnici come l'indirizzo IP e il tipo di browser, e li usa anche per la sicurezza, come spiega la sua informativa.</li>
+<li><strong>Le foto dei prodotti</strong> si caricano dai server di Amazon (<code>ws-eu.amazon-adsystem.com</code>, <code>m.media-amazon.com</code>, <code>images-eu.ssl-images-amazon.com</code>): quando la pagina le mostra, Amazon riceve il tuo indirizzo IP. Alcune foto sono salvate sul nostro sito (<code>/vetrina/img/</code>).</li>
+<li><strong>I font</strong> (i caratteri) sono dentro le pagine: non vengono scaricati da Google o da altri.</li>
+</ul>
+<h2 id="dispositivo">3. Cosa resta sul tuo telefono o computer</h2>
+<p>Alcune funzioni che usi tu salvano piccoli dati <strong>solo nel tuo browser</strong> (localStorage). Non arrivano a noi, non servono a riconoscerti e puoi cancellarli quando vuoi dalle impostazioni del browser. Sono strumenti tecnici, che servono a darti la funzione che hai chiesto: per questo non serve il consenso né un banner.</p>
+<div class="tw" tabindex="0" role="region" aria-label="Tabella: cosa resta nel browser"><table>
+<thead>
+<tr>
+<th>Nome</th>
+<th>A cosa serve</th>
+<th>Pagina</th>
+</tr>
+</thead>
 <tbody>
-<tr><td><code>selecta-preferiti</code></td><td>le offerte che salvi col cuore</td><td>home</td></tr>
-<tr><td><code>selecta-budget</code></td><td>il budget che hai scelto</td><td>home</td></tr>
-<tr><td><code>sel_avv</code></td><td>le parole dei tuoi Avvisi</td><td>home e /avvisi/</td></tr>
-<tr><td><code>sel_mie</code></td><td>le liste regali che hai creato o aperto da questo telefono</td><td>/lista/</td></tr>
-<tr><td><code>sel_&lt;lista&gt;_&lt;prodotto&gt;</code>, <code>selq_&lt;lista&gt;_&lt;prodotto&gt;</code></td><td>i regali che hai segnato o le quote che hai messo da questo telefono</td><td>/lista/</td></tr>
-<tr><td><code>selq_nick</code></td><td>il nome o soprannome che hai scritto</td><td>/lista/</td></tr>
-<tr><td><code>sel_iab_&lt;lista&gt;</code></td><td>ricorda che hai chiuso l'avviso sul browser interno delle app</td><td>/lista/</td></tr>
-<tr><td><code>sel_bn</code>, <code>sel_bn_seen_&lt;gruppo&gt;</code></td><td>i gruppi del Babbo Natale segreto aperti da questo telefono</td><td>/babbonatale/</td></tr>
-<tr><td><code>sel_cp</code></td><td>i compleanni che hai aggiunto</td><td>/compleanni/</td></tr>
-</tbody></table></div></section>
-
-<section class="box"><h2>4. I dati che ci dai tu negli <i>strumenti</i></h2>
-<p>I dati degli strumenti sono salvati sul nostro server, che si trova in <b>Germania</b> (Hetzner Online GmbH). <b>Non salviamo gli indirizzi IP:</b> restano solo in memoria al massimo 24 ore, per limitare gli abusi.</p>
-<div class="pv-t"><table>
-<thead><tr><th>Strumento</th><th>Cosa salviamo</th><th>Per quanto tempo</th></tr></thead>
+<tr>
+<td><code>selecta-preferiti</code></td>
+<td>le offerte che salvi col cuore</td>
+<td>home</td>
+</tr>
+<tr>
+<td><code>selecta-budget</code></td>
+<td>il budget che hai scelto</td>
+<td>home</td>
+</tr>
+<tr>
+<td><code>sel_avv</code></td>
+<td>le parole dei tuoi Avvisi e, se lo scrivi, il prezzo massimo</td>
+<td>home e /avvisi/</td>
+</tr>
+<tr>
+<td><code>sel_mie</code></td>
+<td>le liste regali che hai creato o aperto da questo telefono</td>
+<td>/lista/</td>
+</tr>
+<tr>
+<td><code>sel_&lt;lista&gt;_&lt;prodotto&gt;</code>, <code>selq_&lt;lista&gt;_&lt;prodotto&gt;</code></td>
+<td>i regali che hai segnato o le quote che hai messo da questo telefono</td>
+<td>/lista/</td>
+</tr>
+<tr>
+<td><code>selq_nick</code></td>
+<td>il nome o soprannome che hai scritto</td>
+<td>/lista/</td>
+</tr>
+<tr>
+<td><code>sel_iab_&lt;lista&gt;</code></td>
+<td>ricorda che hai chiuso l'avviso sul browser interno delle app</td>
+<td>/lista/</td>
+</tr>
+<tr>
+<td><code>sel_bn</code>, <code>sel_bn_seen_&lt;gruppo&gt;</code></td>
+<td>i gruppi del Babbo Natale segreto aperti da questo telefono</td>
+<td>/babbonatale/</td>
+</tr>
+<tr>
+<td><code>sel_cp</code></td>
+<td>i compleanni che hai aggiunto</td>
+<td>/compleanni/</td>
+</tr>
+<tr>
+<td><code>sx_add</code> (solo in quella scheda, sessionStorage)</td>
+<td>i prodotti che Lecta ti propone di aggiungere alla lista regali, finché non scegli la lista</td>
+<td>/lista/</td>
+</tr>
+</tbody>
+</table></div>
+<p>Con «Portali su un altro dispositivo» (Avvisi e Compleanni) le tue ricerche o i tuoi compleanni vanno dentro un link, nella parte dopo il #, che il browser non manda a nessun server. Il link lo mandi tu, a te stesso: noi non lo vediamo e non lo salviamo.</p>
+<h2 id="strumenti">4. I dati che ci dai tu negli strumenti</h2>
+<p>I dati degli strumenti sono salvati sul nostro server, che si trova in <strong>Germania</strong> (Hetzner Online GmbH). <strong>Non salviamo gli indirizzi IP:</strong> restano solo in memoria al massimo 24 ore, per limitare gli abusi.</p>
+<div class="tw" tabindex="0" role="region" aria-label="Tabella: cosa salviamo negli strumenti"><table>
+<thead>
+<tr>
+<th>Strumento</th>
+<th>Cosa salviamo</th>
+<th>Per quanto tempo</th>
+</tr>
+</thead>
 <tbody>
-<tr><td><b>Liste regali e Letterina</b></td><td>tipo di lista, data dell'evento, prodotti, note, foto caricate da chi gestisce la lista; per chi segna un regalo: nome o soprannome e biglietto, se li scrive; per i regali di gruppo: soprannome, quota, come riceverla e messaggio. Chi segna un regalo o mette una quota dal bot Telegram lascia anche il suo identificativo Telegram. Se la lista è creata da Telegram o Instagram, anche l'identificativo dell'account</td><td>si cancella da sola <b>6 mesi dopo la data dell'evento</b>; se la data non c'è, <b>12 mesi dopo l'ultima modifica</b>. Chi la gestisce può cancellarla prima</td></tr>
-<tr><td><b>Babbo Natale segreto</b></td><td>nome del gruppo, budget, data, nomi dei partecipanti, desideri, coppie da evitare, abbinamenti; per chi usa Telegram, l'identificativo Telegram</td><td>si cancella da solo <b>30 giorni dopo la data dello scambio</b>; se la data non c'è, <b>60 giorni dopo la creazione</b></td></tr>
-<tr><td><b>Compleanni (dal sito)</b></td><td>niente: nome, data e budget servono solo a creare il file del calendario, che scarichi tu e che non salviamo</td><td>non salviamo nulla</td></tr>
-<tr><td><b>Avvisi (dal sito)</b></td><td>niente: le parole restano nel tuo browser</td><td>non salviamo nulla</td></tr>
-</tbody></table></div>
-<p><b>Email (facoltativa)</b> nelle liste regali e nel Babbo Natale segreto:</p>
+<tr>
+<td><strong>Liste regali e Letterina</strong></td>
+<td>tipo di lista, data dell'evento, prodotti, note, foto caricate da chi gestisce la lista; per chi segna un regalo: nome o soprannome e biglietto, se li scrive; per i regali di gruppo: soprannome, quota, come riceverla e messaggio. Chi segna un regalo o mette una quota dal bot Telegram lascia anche il suo identificativo Telegram. Se la lista è creata da Telegram o Instagram, anche l'identificativo dell'account</td>
+<td>si cancella da sola <strong>6 mesi dopo la data dell'evento</strong>; se la data non c'è, <strong>12 mesi dopo l'ultima modifica</strong>. Chi la gestisce può cancellarla prima</td>
+</tr>
+<tr>
+<td><strong>Babbo Natale segreto</strong></td>
+<td>nome del gruppo, budget, data, nomi dei partecipanti, desideri (anche i prodotti Amazon scelti: codice, nome e foto del prodotto), coppie da evitare, abbinamenti, le idee private di chi fa il regalo (le vede solo lui; si cancellano anche a ogni nuova estrazione); per chi usa Telegram, l'identificativo Telegram</td>
+<td>si cancella da solo <strong>30 giorni dopo la data dello scambio</strong>; se la data non c'è, <strong>60 giorni dopo la creazione</strong></td>
+</tr>
+<tr>
+<td><strong>Compleanni (dal sito)</strong></td>
+<td>niente: nome, data e budget servono solo a creare il file del calendario, che scarichi tu e che non salviamo</td>
+<td>non salviamo nulla</td>
+</tr>
+<tr>
+<td><strong>Avvisi (dal sito)</strong></td>
+<td>niente: le parole restano nel tuo browser</td>
+<td>non salviamo nulla</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Email (facoltativa)</strong> nelle liste regali e nel Babbo Natale segreto:</p>
 <ul>
 <li>serve solo per mandarti il tuo link e per rimandartelo se lo perdi;</li>
-<li><b>non salviamo il tuo indirizzo</b>: teniamo solo un'impronta cifrata, che non permette di risalire all'indirizzo e serve a riconoscerlo se chiedi di nuovo il link. Si cancella con la lista o il gruppo;</li>
-<li>l'email parte tramite <b>Resend</b> (Resend, Inc., Stati Uniti), che la riceve solo per consegnarla. I server usati per l'invio sono nell'Unione europea (Irlanda).</li>
+<li><strong>non salviamo il tuo indirizzo</strong>: teniamo solo un'impronta cifrata, che non permette di risalire all'indirizzo e serve a riconoscerlo se chiedi di nuovo il link. Si cancella con la lista o il gruppo;</li>
+<li>l'email parte tramite <strong>Resend</strong> (Resend, Inc., Stati Uniti), che la riceve solo per consegnarla. I server usati per l'invio sono nell'Unione europea (Irlanda).</li>
 </ul>
-<p><b>Base giuridica:</b> l'esecuzione del servizio che chiedi (art. 6.1.b GDPR). L'email è sempre facoltativa: senza email lo strumento funziona lo stesso.</p>
-<p><b>Non usiamo questi dati per pubblicità, non li vendiamo e non li usiamo per profilarti.</b></p>
-<p><b>Dati di altre persone:</b> se scrivi nomi di altri, per esempio i partecipanti al Babbo Natale segreto, assicurati che siano d'accordo.</p>
-<p><b>Minori:</b> gli strumenti sono pensati per adulti. La Letterina a Babbo Natale va compilata con un genitore.</p></section>
-
-<section class="box"><h2>5. Il bot Telegram <i>@SelectaOfferte_bot</i></h2>
-<p>Il bot è facoltativo. Se lo usi salviamo l'identificativo Telegram e quello che gli chiedi:</p>
+<p><strong>Base giuridica:</strong> l'esecuzione del servizio che chiedi (art. 6.1.b GDPR). L'email è sempre facoltativa: senza email lo strumento funziona lo stesso.</p>
+<p><strong>Non usiamo questi dati per pubblicità, non li vendiamo e non li usiamo per profilarti.</strong></p>
+<p><strong>Dati di altre persone:</strong> se scrivi nomi di altri, per esempio i partecipanti al Babbo Natale segreto, assicurati che siano d'accordo.</p>
+<p><strong>Minori:</strong> gli strumenti sono pensati per adulti. La Letterina a Babbo Natale va compilata con un genitore.</p>
+<h2 id="avvisi-email">4 bis. Avvisi di prezzo via email</h2>
+<p><strong>Avvisi di prezzo via email.</strong> Se chiedi di essere avvisato quando un prodotto scende sotto un prezzo, usiamo la tua email solo per questo: ti mandiamo un'email di conferma e, dopo che hai confermato, un'email quando vediamo il prodotto a quel prezzo o meno. In questo caso dobbiamo conservare il tuo indirizzo, insieme al prodotto e al prezzo scelto, finché l'avviso è attivo: si cancella quando lo togli dal link presente in ogni email o, al più tardi, dopo 90 giorni. Se non confermi, si cancella entro 48 ore. Le email partono tramite il servizio Resend. Non mandiamo pubblicità.</p>
+<p><strong>Base giuridica:</strong> il tuo consenso (art. 6.1.a GDPR), che dai con la casella del modulo e che puoi revocare quando vuoi dal link presente in ogni email.</p>
+<h2 id="bot-telegram">5. Il bot Telegram @SelectaOfferte_bot (facoltativo)</h2>
+<p>Se usi il bot salviamo l'identificativo Telegram e quello che gli chiedi:</p>
 <ul>
-<li><b>avvisi:</b> le parole e la data, più l'elenco delle offerte già mandate (cancellato dopo 30 giorni). Con il comando <code>/stop</code> cancelli i tuoi avvisi;</li>
-<li><b>compleanni:</b> il nome che scrivi, giorno e mese (mai l'anno), budget e gusti, finché non li togli;</li>
-<li><b>ricerche:</b> per statistiche interne teniamo il testo cercato con un codice al posto del tuo identificativo. Dopo <b>90 giorni</b> togliamo anche il codice: restano solo le parole cercate, senza nessun legame con chi le ha scritte, per un massimo di <b>400 giorni</b>.</li>
+<li><strong>avvisi:</strong> le parole e la data (o il prodotto e il prezzo, se chiedi un avviso di prezzo), più l'elenco delle offerte già mandate (cancellato dopo 30 giorni). Con il comando <code>/stop</code> cancelli i tuoi avvisi;</li>
+<li><strong>lista del Black Friday:</strong> i prodotti che scrivi diventano avvisi (vedi sopra); l'elenco della lista si cancella <strong>7 giorni dopo la fine</strong> della lista (dal bot 166);</li>
+<li><strong>compleanni:</strong> il nome che scrivi, giorno e mese (mai l'anno), budget e gusti, finché non li togli;</li>
+<li><strong>ricerche:</strong> per statistiche interne teniamo il testo cercato con un codice al posto del tuo identificativo. Dopo <strong>90 giorni</strong> togliamo anche il codice: restano solo le parole cercate, senza nessun legame con chi le ha scritte, per un massimo di <strong>400 giorni</strong>.</li>
 </ul>
-<p>Valgono anche le regole di Telegram.</p></section>
-
-<section class="box"><h2>6. <i>Instagram</i></h2>
+<p>Valgono anche le regole di Telegram.</p>
+<h2 id="instagram">6. Instagram</h2>
 <p>Se scrivi in privato a @selectaofferte su Instagram (per esempio LISTA, REGALO o SEGRETO) o commenti un post con LINK, il bot ti risponde. Per farlo salviamo:</p>
 <ul>
-<li>l'identificativo del tuo account Instagram e le parole che cerchi, per <b>90 giorni</b>;</li>
-<li>l'identificativo dei commenti e dei messaggi già gestiti, per non rispondere due volte (non il testo), per <b>90 giorni</b>;</li>
+<li>l'identificativo del tuo account Instagram e le parole che cerchi, per <strong>90 giorni</strong>;</li>
+<li>l'identificativo dei commenti e dei messaggi già gestiti, per non rispondere due volte (non il testo), per <strong>90 giorni</strong>;</li>
 <li>le liste regali che crei in privato su Instagram, collegate al tuo account: valgono gli stessi tempi delle altre liste (sezione 4);</li>
 <li>le ricerche finiscono anche nel registro per statistiche interne, con un codice al posto del tuo identificativo, tolto dopo 90 giorni, per un massimo di 400 giorni (come per Telegram, sezione 5).</li>
 </ul>
-<p>Valgono anche le regole di Instagram (Meta).</p></section>
-
-<section class="box"><h2>7. Suggerimenti <i>(«Dicci la tua»)</i></h2>
-<p>Se ci mandi un suggerimento dal bot o rispondendo a una storia, salviamo il testo, la data e da dove arriva (Telegram o Instagram), senza il tuo nome: il nome lo vede solo il titolare, nel messaggio che riceve. Teniamo solo gli ultimi 300 suggerimenti.</p></section>
-
-<section class="box"><h2>8. Programma <i>partner</i></h2>
-<p>Se arrivi a Selecta dal link di un partner, per calcolare quanto gli spetta salviamo il codice del partner, la data e l'identificativo Telegram o Instagram con cui ti sei iscritto. Per gli account Instagram salviamo anche il numero di follower e di profili seguiti, solo per riconoscere i profili finti. La base giuridica è il nostro legittimo interesse a pagare correttamente i partner e a evitare frodi (art. 6.1.f GDPR). Questi dati si cancellano dopo il pagamento a cui si riferiscono, e comunque entro <b>13 mesi</b>. Se esci dal canale prima della conferma, se il profilo viene scartato o se hai solo aperto il bot dal link, si cancellano dopo <b>45 giorni</b>.</p></section>
-
-<section class="box"><h2>9. Link affiliati <i>Amazon</i></h2>
-<p>In qualità di Affiliato Amazon, Selecta riceve un guadagno dagli acquisti idonei. Quando apri un link verso Amazon passi sul sito di Amazon, che usa i suoi cookie per riconoscere che arrivi da Selecta. Da quel momento valgono l'informativa privacy e quella sui cookie di Amazon.it: <a href="https://www.amazon.it/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ" target="_blank" rel="noopener">informativa privacy di Amazon.it</a>.</p>
-<p>I prezzi che mostriamo sono quelli visti da Selecta nel giorno e all'ora indicati e possono essere cambiati: vale il prezzo su Amazon al momento dell'acquisto.</p></section>
-
-<section class="box"><h2>10. Altri <i>siti</i></h2>
-<p>I link a Telegram, WhatsApp, Instagram, TikTok e YouTube aprono quei servizi. Il sito non incorpora i loro contenuti e non carica i loro script. Lì valgono le loro regole sulla privacy.</p></section>
-
-<section class="box"><h2>11. I tuoi <i>diritti</i></h2>
-<p>Puoi chiedere di vedere, correggere o cancellare i tuoi dati, limitarne l'uso, opporti o riceverne una copia (articoli 15-22 del GDPR), scrivendo a <a href="mailto:selectaofferte@gmail.com"><b>selectaofferte@gmail.com</b></a>. Hai anche il diritto di presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">www.garanteprivacy.it</a>).</p></section>
-
-<section class="box"><h2>12. <i>Modifiche</i></h2>
-<p>Se cambia qualcosa aggiorniamo questa pagina e la data in alto.</p></section>
+<p>Valgono anche le regole di Instagram (Meta).</p>
+<h2 id="suggerimenti">7. Suggerimenti («Dicci la tua»)</h2>
+<p>Se ci mandi un suggerimento dal bot o rispondendo a una storia, salviamo il testo, la data e da dove arriva (Telegram o Instagram), senza il tuo nome: il nome lo vede solo il titolare, nel messaggio che riceve. Teniamo solo gli ultimi 300 suggerimenti.</p>
+<h2 id="lecta">7 bis. Lecta, l'assistente agli acquisti</h2>
+<p>Lecta risponde sul sito, su Telegram e su Instagram. Quando le fai una domanda, la domanda, le ultime domande e risposte della stessa conversazione (al massimo 6) e la foto, se ne aggiungi una, vengono inviate al servizio di intelligenza artificiale di Anthropic (Anthropic, PBC, Stati Uniti) per creare la risposta. A volte, per rispondere, Lecta fa anche una ricerca sul web. Sul sito la foto viene rimpicciolita nel tuo browser prima di partire. Non mandare foto con persone o dati personali.</p>
+<p>Cosa resta sul nostro server:</p>
+<ul>
+<li><strong>conversazioni e foto: niente.</strong> Non le salviamo e non scriviamo registri delle richieste. Sul sito la conversazione resta solo nella pagina aperta;</li>
+<li><strong>la prima domanda di una conversazione</strong>, solo come testo insieme alla risposta, senza nessun dato su chi l'ha scritta, può restare in memoria fino a <strong>12 ore</strong>, per non rifare due volte la stessa domanda;</li>
+<li><strong>i limiti di uso</strong> (sul sito 10 domande al giorno, 5 con foto, contate per indirizzo IP) sono contatori in memoria, cancellati entro <strong>24 ore</strong>. Su Telegram e Instagram il limite usa un codice anonimo che cambia ogni giorno;</li>
+<li><strong>su Telegram e Instagram</strong> la conversazione resta in memoria per <strong>30 minuti</strong>, per capire le domande che seguono;</li>
+<li><strong>i totali del giorno</strong> (quante domande, quanti voti «Utile» e «Non utile», quanto è costato) per <strong>70 giorni</strong>, senza dati delle persone.</li>
+</ul>
+<p>Se chiedi un'idea a Lecta dal Babbo Natale segreto, nella domanda vanno il budget del gruppo e i desideri scritti dalla persona a cui fai il regalo, senza il suo nome. Se la chiedi da una lista regali, nella domanda va il tipo di lista (per esempio «lista nascita»).</p>
+<p>Su Instagram anche i commenti ai post possono essere letti dall'intelligenza artificiale di Anthropic, per capire se qualcuno chiede il link.</p>
+<h2 id="partner">8. Programma partner</h2>
+<p>Se arrivi a Selecta dal link di un partner, per calcolare quanto gli spetta salviamo il codice del partner, la data e l'identificativo Telegram o Instagram con cui ti sei iscritto. Per gli account Instagram salviamo anche il numero di follower e di profili seguiti, solo per riconoscere i profili finti. La base giuridica è il nostro legittimo interesse a pagare correttamente i partner e a evitare frodi (art. 6.1.f GDPR). Questi dati si cancellano dopo il pagamento a cui si riferiscono, e comunque entro <strong>13 mesi</strong>. Se esci dal canale prima della conferma, se il profilo viene scartato o se hai solo aperto il bot dal link, si cancellano dopo <strong>45 giorni</strong>.</p>
+<h2 id="amazon">9. Link affiliati Amazon</h2>
+<p>In qualità di Affiliato Amazon, Selecta riceve un guadagno dagli acquisti idonei. Quando apri un link verso Amazon passi sul sito di Amazon, che usa i suoi cookie per riconoscere che arrivi da Selecta. Da quel momento valgono l'informativa privacy e quella sui cookie di Amazon.it. Informativa privacy di Amazon.it: <a href="https://www.amazon.it/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ" target="_blank" rel="noopener">https://www.amazon.it/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ</a></p>
+<p>I prezzi che mostriamo sono quelli visti da Selecta nel giorno e all'ora indicati e possono essere cambiati: vale il prezzo su Amazon al momento dell'acquisto.</p>
+<h2 id="altri-siti">10. Altri siti</h2>
+<p>I link a Telegram, WhatsApp, Instagram, TikTok, Facebook e YouTube aprono quei servizi. Il sito non incorpora i loro contenuti e non carica i loro script. Lì valgono le loro regole sulla privacy.</p>
+<h2 id="diritti">11. I tuoi diritti</h2>
+<p>Puoi chiedere di vedere, correggere o cancellare i tuoi dati, limitarne l'uso, opporti o riceverne una copia (articoli 15-22 del GDPR), scrivendo a <strong>selectaofferte@gmail.com</strong>. Hai anche il diritto di presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">www.garanteprivacy.it</a>).</p>
+<h2 id="modifiche">12. Modifiche</h2>
+<p>Se cambia qualcosa aggiorniamo questa pagina e la data in alto.</p>
 </main>
-<section class="sx-follow" aria-label="Segui Selecta"><p>Segui <i>Selecta</i><span>Le offerte nuove appena le scegliamo. Gratis.</span></p><div class="sx-follow__links"><a href="https://t.me/addlist/5ClN-dQAjYkyNzJk" target="_blank" rel="noopener"><svg class="sx-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram</a><a href="https://whatsapp.com/channel/0029Vb9SVJEHwXbHm0XbMt0A" target="_blank" rel="noopener"><svg class="sx-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a><a href="https://www.instagram.com/selectaofferte/" target="_blank" rel="noopener"><svg class="sx-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram</a></div></section>
-<footer><a class="sx-flogo" href="/" aria-label="Selecta"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2667 1420" aria-hidden="true" focusable="false"><g transform="translate(60,60)"><path d="M184.0 999Q164.0 999 139.5 995.0Q115.0 991 93.5 985.0Q72.0 979 60.0 972Q53.0 968 49.5 963.5Q46.0 959 46.0 948L41.0 791Q41.0 771 54.0 771Q65.0 771 69.0 789L78.0 827Q112.0 970 205.0 970Q255.0 970 284.5 936.5Q314.0 903 314.0 842Q314.0 783 283.5 732.0Q253.0 681 186.0 631Q112.0 578 78.0 528.5Q44.0 479 44.0 423Q44.0 349 95.5 304.5Q147.0 260 227.0 260Q257.0 260 285.0 267.0Q313.0 274 331.0 287Q337.0 291 340.5 296.0Q344.0 301 344.0 309L347.0 460Q347.0 477 334.0 477Q325.0 477 321.0 463L314.0 438Q292.0 361 268.5 325.5Q245.0 290 201.0 290Q158.0 290 132.5 318.0Q107.0 346 107.0 397Q107.0 440 135.0 479.0Q163.0 518 233.0 574Q308.0 635 342.5 691.5Q377.0 748 377.0 812Q377.0 868 352.0 910.0Q327.0 952 283.5 975.5Q240.0 999 184.0 999Z" fill="#14233B"/><path d="M599.0 999Q551.0 999 513.0 967.0Q475.0 935 452.5 876.5Q430.0 818 430.0 741Q430.0 662 453.0 602.0Q476.0 542 516.0 508.0Q556.0 474 605.0 474Q664.0 474 700.5 522.5Q737.0 571 737.0 680Q737.0 713 712.0 713H522.0Q502.0 713 502.0 736Q502.0 842 533.0 895.0Q564.0 948 612.0 948Q650.0 948 674.0 921.0Q698.0 894 713.0 830Q716.0 819 726.0 819Q738.0 819 735.0 839Q719.0 928 684.0 963.5Q649.0 999 599.0 999ZM519.0 688H620.0Q668.0 688 668.0 638Q668.0 573 652.0 536.0Q636.0 499 604.0 499Q565.0 499 538.5 544.0Q512.0 589 504.0 672Q502.0 688 519.0 688Z" fill="#14233B"/><path d="M782.0 990Q770.0 990 770.0 979Q770.0 969 781.0 967L795.0 965Q816.0 962 826.0 953.0Q836.0 944 836.0 923V350Q836.0 332 830.5 325.0Q825.0 318 811.0 317L788.0 314Q777.0 312 777.0 302Q777.0 292 788.0 290Q816.0 284 836.0 276.0Q856.0 268 869.0 260Q885.0 250 893.0 250Q904.0 250 904.0 266V923Q904.0 944 910.5 952.5Q917.0 961 938.0 964L961.0 967Q972.0 969 972.0 979Q972.0 990 960.0 990Z" fill="#14233B"/><path d="M1174.0 999Q1126.0 999 1088.0 967.0Q1050.0 935 1027.5 876.5Q1005.0 818 1005.0 741Q1005.0 662 1028.0 602.0Q1051.0 542 1091.0 508.0Q1131.0 474 1180.0 474Q1239.0 474 1275.5 522.5Q1312.0 571 1312.0 680Q1312.0 713 1287.0 713H1097.0Q1077.0 713 1077.0 736Q1077.0 842 1108.0 895.0Q1139.0 948 1187.0 948Q1225.0 948 1249.0 921.0Q1273.0 894 1288.0 830Q1291.0 819 1301.0 819Q1313.0 819 1310.0 839Q1294.0 928 1259.0 963.5Q1224.0 999 1174.0 999ZM1094.0 688H1195.0Q1243.0 688 1243.0 638Q1243.0 573 1227.0 536.0Q1211.0 499 1179.0 499Q1140.0 499 1113.5 544.0Q1087.0 589 1079.0 672Q1077.0 688 1094.0 688Z" fill="#14233B"/><path d="M1517.0 999Q1473.0 999 1437.5 969.5Q1402.0 940 1381.0 885.0Q1360.0 830 1360.0 754Q1360.0 669 1385.5 606.0Q1411.0 543 1455.0 508.5Q1499.0 474 1553.0 474Q1599.0 474 1625.0 492Q1635.0 499 1635.0 514L1637.0 636Q1637.0 651 1625.0 651Q1614.0 651 1611.0 638Q1597.0 583 1584.0 553.0Q1571.0 523 1557.0 511.5Q1543.0 500 1526.0 500Q1506.0 500 1484.5 523.0Q1463.0 546 1448.5 597.5Q1434.0 649 1434.0 733Q1434.0 840 1461.5 894.0Q1489.0 948 1533.0 948Q1568.0 948 1591.5 919.0Q1615.0 890 1632.0 814Q1635.0 803 1644.0 803Q1656.0 803 1653.0 823Q1642.0 893 1622.5 931.5Q1603.0 970 1576.5 984.5Q1550.0 999 1517.0 999Z" fill="#14233B"/><path d="M1823.0 999Q1788.0 999 1765.5 974.5Q1743.0 950 1743.0 894V520Q1743.0 508 1731.0 508H1702.0Q1686.0 508 1686.0 496Q1686.0 488 1695.0 482Q1728.0 459 1748.0 432.5Q1768.0 406 1783.0 360Q1790.0 339 1800.0 339Q1811.0 339 1811.0 355V466Q1811.0 480 1825.0 480H1890.0Q1906.0 480 1906.0 494Q1906.0 508 1890.0 508H1825.0Q1811.0 508 1811.0 522V895Q1811.0 917 1818.0 929.5Q1825.0 942 1844.0 942Q1865.0 942 1878.5 921.0Q1892.0 900 1896.0 853Q1898.0 839 1909.0 839Q1921.0 839 1921.0 854Q1918.0 931 1889.5 965.0Q1861.0 999 1823.0 999Z" fill="#14233B"/><path d="M2055.0 999Q2013.0 999 1986.0 972.5Q1959.0 946 1959.0 902Q1959.0 859 1986.0 820.5Q2013.0 782 2060.0 751.0Q2107.0 720 2167.0 701Q2180.0 697 2180.0 684V593Q2180.0 545 2165.0 524.5Q2150.0 504 2124.0 504Q2099.0 504 2078.5 526.5Q2058.0 549 2049.0 602Q2044.0 634 2027.5 648.5Q2011.0 663 1994.0 663Q1966.0 663 1966.0 635Q1966.0 606 1982.5 577.5Q1999.0 549 2026.0 525.5Q2053.0 502 2085.0 488.0Q2117.0 474 2149.0 474Q2248.0 474 2248.0 589V895Q2248.0 937 2269.0 937Q2282.0 937 2293.0 919.5Q2304.0 902 2304.0 860Q2304.0 844 2317.0 844Q2329.0 844 2329.0 861Q2329.0 934 2303.5 966.5Q2278.0 999 2246.0 999Q2222.0 999 2208.0 979.5Q2194.0 960 2189.0 933Q2188.0 923 2180.5 922.5Q2173.0 922 2166.0 932Q2142.0 965 2117.0 982.0Q2092.0 999 2055.0 999ZM2082.0 953Q2108.0 953 2130.0 934.5Q2152.0 916 2166.0 885.0Q2180.0 854 2180.0 815V742Q2180.0 723 2159.0 731Q2098.0 753 2064.5 791.5Q2031.0 830 2031.0 884Q2031.0 953 2082.0 953Z" fill="#14233B"/><path d="M2441.0 999Q2419.0 999 2403.5 984.5Q2388.0 970 2388.0 946Q2388.0 923 2403.5 908.5Q2419.0 894 2441.0 894Q2461.0 894 2477.0 908.5Q2493.0 923 2493.0 946Q2493.0 970 2477.0 984.5Q2461.0 999 2441.0 999Z" fill="#D4AF6A"/></g></svg></a><p>#ad · In qualità di Affiliato Amazon, Selecta riceve un guadagno dagli acquisti idonei. I prezzi sono quelli visti nel giorno indicato e possono cambiare: controllali su Amazon.</p>
-<p><a href="/">selectaofferte.it</a> · <a href="/vetrina/">Vetrina</a> · <a href="/privacy/">Privacy</a></p></footer>
-<script id="sx-home-js">
-/* Tasto Home: se questa scheda l'ha aperta la home di Selecta, la chiude e si torna lì.
-   Se il browser non lo permette (o si arriva da un altro sito), apre la home. */
-(function(){
-  var fromHome = false;
-  try {
-    var r = document.referrer ? new URL(document.referrer) : null;
-    fromHome = !!r && r.origin === location.origin && /^\/(?:(?:tech|casa|bimbi|black-friday|natale)\/?)?$/.test(r.pathname);
-  } catch (e) {}
-  var links = document.querySelectorAll('[data-sx-home]');
-  for (var i = 0; i < links.length; i++) links[i].addEventListener('click', function (e) {
-    if (!fromHome || history.length > 1) return;
-    e.preventDefault();
-    try { window.close(); } catch (_) {}
-    setTimeout(function () { location.href = '/'; }, 300);
-  });
-})();
-</script>
+<footer>Selecta Offerte · <a href="/">Home</a> · Per le domande sulla privacy: <a href="mailto:selectaofferte@gmail.com">selectaofferte@gmail.com</a></footer>
 <script src="/lecta/lecta.js" defer></script>
-</body></html>
+</body>
+</html>
