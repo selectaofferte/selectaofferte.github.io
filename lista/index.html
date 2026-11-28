@@ -1050,7 +1050,7 @@ var hasApi=APIB&&APIB.indexOf('__')!=0;
     if (x) parts.push(x === 1 ? '1 link non riconosciuto' : x + ' link non riconosciuti');
     var t = parts.join(' · ') + '.';
     if (o) t += ' Ne aggiungiamo 20 per volta: incolla gli altri dopo.';
-    if (r.piena) t += ' La lista è piena.';
+    if (r.piena) t += ' La lista è piena: togline qualcuno per aggiungerne altri.';
     lh.innerHTML = '<span class="' + (n ? 'ok' : 'ko') + '"></span>';
     lh.firstChild.textContent = (n ? '✓ ' : '') + t;
     if (n) { li.value = ''; grow(); }
