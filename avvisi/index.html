@@ -655,7 +655,7 @@ fetch('/regalo/regalo.json?v='+Date.now()).then(function(r){return r.json()}).th
   var f = document.getElementById('sx-pz'), h = document.getElementById('sx-pzh');
   function parse(t){ t = String(t || '').replace(/[\s€]/g, ''); if (!/^\d{1,6}([.,]\d{1,2})?$/.test(t)) return NaN; return Math.round(parseFloat(t.replace(',', '.')) * 100) / 100; }
   function dot(v){ var c = Math.round(v * 100); return c % 100 ? (c / 100).toFixed(2) : String(c / 100); }
-  function euro(v){ var c = Math.round(v * 100); return (c % 100 ? (c / 100).toFixed(2).replace('.', ',') : String(c / 100)) + ' €'; }
+  function euro(v){ var c = Math.round(v * 100), t = (c / 100).toFixed(2).split('.'); return t[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (c % 100 ? ',' + t[1] : '') + ' €'; }
   function base(q){ return String(q).split('<')[0].trim(); }
   function max(q){ var m = /<\s*(\d{1,6}(?:\.\d{1,2})?)\s*$/.exec(String(q)); return m ? parseFloat(m[1]) : 0; }
   window.sxPzBase = function(q){ return base(q).toLowerCase(); };
