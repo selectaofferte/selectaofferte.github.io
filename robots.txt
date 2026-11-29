@@ -4,6 +4,8 @@ Allow: /
 # pagine di passaggio verso Amazon: non servono su Google
 Disallow: /vai/
 Disallow: /*?a=
+# pagine dei gruppi del Babbo Natale segreto (?g=, ?c=, ?t=): mai su Google. La pagina vuota sì.
+Disallow: /babbonatale/?
 
 # Motori di ricerca e assistenti AI: benvenuti, con le stesse regole di tutti (aggiunto dal bot di Selecta)
 User-agent: OAI-SearchBot
@@ -20,5 +22,7 @@ User-agent: CCBot
 Allow: /
 Disallow: /vai/
 Disallow: /*?a=
+# pagine dei gruppi del Babbo Natale segreto (?g=, ?c=, ?t=): mai su Google. La pagina vuota sì.
+Disallow: /babbonatale/?
 
 Sitemap: https://selectaofferte.it/sitemap.xml
